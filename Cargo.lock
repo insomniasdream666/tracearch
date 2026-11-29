@@ -136,8 +136,6 @@ dependencies = [
  "tauri",
  "tauri-build",
  "tauri-plugin-log",
- "tracearch-core",
- "tracearch-eda",
 ]
 
 [[package]]
@@ -4034,6 +4032,7 @@ dependencies = [
  "clap",
  "rusqlite",
  "serde",
+ "serde_json",
  "thiserror 2.0.21",
  "tracearch-eda",
  "uuid",

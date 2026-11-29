@@ -7,6 +7,12 @@
 
 # Tauri
 /src-tauri/gen/
+*.rc
+
+# .deb packaging
+/scripts/deb/deb-tmp/
+/deb_dist/
+*.deb
 
 # Build artifacts
 *.d

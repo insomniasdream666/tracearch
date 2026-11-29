@@ -12,10 +12,6 @@ name = "app_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [dependencies]
-# core crate: CLI + storage + EDA engine bridge
-tracearch-core = { path = "../crates/tracearch-core", version = "0.1" }
-tracearch-eda = { path = "../crates/tracearch-eda", version = "0.1" }
-
 # Tauri 2.0 Wry backend (GTK/WebKitGTK on Linux)
 tauri = { version = "2.12", features = ["wry"] }
 tauri-plugin-log = "2"
