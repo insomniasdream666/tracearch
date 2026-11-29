@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tracearch - Local-first AI PCB EDA</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <div class="logo">
+        <svg viewBox="0 0 40 40" width="32" height="32">
+          <rect x="4" y="8" width="14" height="24" rx="2" fill="#4f46e5"/>
+          <rect x="22" y="8" width="14" height="24" rx="2" fill="#7c3aed"/>
+          <circle cx="13" cy="16" r="3" fill="#ffffff"/>
+          <circle cx="27" cy="16" r="3" fill="#ffffff"/>
+          <rect x="6" y="24" width="12" height="4" rx="1" fill="#ffffff"/>
+          <rect x="22" y="24" width="12" height="4" rx="1" fill="#ffffff"/>
+        </svg>
+        <h1>Tracearch</h1>
+      </div>
+      <nav class="nav-links">
+        <button class="nav-btn active">Boards</button>
+        <button class="nav-btn">Design</button>
+        <button class="nav-btn">Verify</button>
+        <button class="nav-btn">AI Copilot</button>
+      </nav>
+    </header>
+    <main class="main-content">
+      <section class="boards-view">
+        <h2>Your Boards</h2>
+        <div class="board-list">
+          <div class="board-card" v-for="board in boards" :key="board.id" @click="loadBoard(board.id)">
+            <div class="board-card-header">
+              <h3>{{ board.name }}</h3>
+              <span class="board-status">{{ board.status }}</span>
+            </div>
+            <p class="board-desc">{{ board.description }}</p>
+            <span class="board-meta">Last edited: {{ board.updatedAt }}</span>
+          </div>
+        </div>
+        <button class="btn-primary" @click="newBoard">New Board</button>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

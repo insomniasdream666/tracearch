@@ -1,0 +1,14 @@
+# tracearch workspace root manifest.
+
+[workspace]
+members = [
+    "crates/tracearch-core",
+    "crates/tracearch-eda",
+    "src-tauri",
+]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

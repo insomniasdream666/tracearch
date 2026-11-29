@@ -1,0 +1,22 @@
+# tracearch-core — core crate manifest.
+
+[package]
+name = "tracearch-core"
+version = "0.1.0"
+edition = "2021"
+description = "Tracearch core: storage, configuration, verification, and CLI."
+
+[dependencies]
+# CLI (required)
+clap = { version = "4", features = ["derive"] }
+# Storage (SQLite persistence layer)
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+# UUID for design IDs
+uuid = { version = "1", features = ["v4"] }
+# EDA engine — owned by the same workspace
+tracearch-eda = { path = "../tracearch-eda", version = "0.1" }
+
+# Tauri app — native desktop GUI (hidden from pkg-config; not linked)
+# Added in option a when building the Tauri desktop app.

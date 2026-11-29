@@ -1,0 +1,25 @@
+# Cargo
+/target/
+
+# Vite / frontend
+/dist/
+/web/node_modules/
+
+# Tauri
+/src-tauri/gen/
+
+# Build artifacts
+*.d
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Environment
+.env
+.env.local

@@ -1,0 +1,12 @@
+# tracearch-eda — EDA engine crate manifest.
+
+[package]
+name = "tracearch-eda"
+version = "0.1.0"
+edition = "2021"
+description = "Tracearch EDA engine: geometry, netlist, DRC, ERC, and KiCad native file I/O."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+
